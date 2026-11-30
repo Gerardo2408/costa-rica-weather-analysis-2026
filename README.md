@@ -163,6 +163,58 @@ This scatter plot displays the relationship between average relative humidity an
 
 
 ---
+## Python Enviroment Installation and Setup
+
+Follow these steps to set up the Python environment and run the Jupyter Notebooks locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Gerardo2408/costa-rica-weather-analysis-2026.git
+
+cd costa-rica-weather-analysis-2026/Costa_Rica_Weather_Analysis
+```
+
+### 2. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 3. Activate the virtual environment
+
+**Windows:**
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+```bash
+source venv/bin/activate
+```
+
+### 4. Install dependencies
+
+```bash
+python -m pip install --upgrade pip
+
+pip install -r requirements.txt
+```
+
+### 5. Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+Alternatively, you can open the project in Visual Studio Code and select the newly created virtual environment as your Python interpreter.
+
+### 6. Run the notebooks
+
+Navigate to the `notebooks/` directory and open the desired `.ipynb` file.
+
+Make sure the virtual environment is activated and selected as the notebook kernel before running the cells. 
+---
 
 ## Project Limitations
 - The analysis covers only the first six months of 2026.
