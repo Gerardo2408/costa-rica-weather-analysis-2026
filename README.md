@@ -68,6 +68,8 @@ Costa_Rica_Weather_Analysis/
 │
 ├── excel/
 │
+├── notebooks/
+│
 ├── tableau/
 │
 ├── python/
@@ -76,7 +78,9 @@ Costa_Rica_Weather_Analysis/
 │
 ├── report/
 │
-└── README.md
+├── README.md
+│
+└── requirements.txt
 ```
 
 ---
